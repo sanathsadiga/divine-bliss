@@ -1,0 +1,74 @@
+/* Phone-first refinements: readable text, comfortable controls, natural height. */
+main, section, article, form, .intro-grid > *, .course > *, .contact > * { min-width: 0; }
+.curriculum summary b span { font-size: inherit; color: inherit; }
+@media (max-width: 700px) {
+  html { scroll-padding-top: 125px; }
+  header { height: auto; min-height: 80px; flex-wrap: wrap; gap: 0 8px; padding: 12px 5% 0; }
+  header .brand { gap: 5px; }
+  header .brand b { font-size: 24px; }
+  header .brand small { font-size: 8px; letter-spacing: 1.6px; }
+  header .brand svg { width: 32px; height: 40px; flex-shrink: 0; }
+  .nav-actions { gap: 0; }
+  .language { gap: 2px; }
+  .language button { min-width: 44px; min-height: 44px; padding: 8px 5px; font-size: 12px; }
+  header nav { display: flex; order: 3; width: 100%; justify-content: space-between; gap: 10px; margin-top: 8px; border-top: 1px solid var(--line); }
+  header nav a { display: flex; align-items: center; min-height: 44px; font-size: 12px; }
+  .hero, html[lang=kn] .hero { height: auto; min-height: 0; max-height: none; }
+  .hero-content, html[lang=kn] .hero-content { padding: 60px 6% 35px; max-width: none; }
+  .hero-content h1 { font-size: clamp(42px, 12vw, 66px); line-height: 1.07; letter-spacing: -1.2px; overflow-wrap: break-word; }
+  html[lang=kn] .hero-content h1 { font-size: clamp(27px, 7.8vw, 39px); line-height: 1.6; letter-spacing: 0; }
+  .hero-content > p { font-size: 15px; max-width: 440px; }
+  .hero .eyebrow { font-size: 9px; letter-spacing: 1.3px; gap: 10px; }
+  .hero .line { width: 20px; flex-shrink: 0; }
+  .hero-note { align-items: flex-start; font-size: 12px; margin-top: 26px; }
+  .hero-note .sun { line-height: 1.3; }
+  .hero-bottom { position: relative; inset: auto; margin: 0 6%; padding: 20px 0; border-top: 1px solid #ffffff30; gap: 15px; align-items: center; font-size: 8px; }
+  .hero-bottom > * { flex: 1; }
+  .hero-bottom a { justify-content: flex-end; align-items: center; text-align: right; min-height: 44px; }
+  .section { padding: 56px 6%; }
+  h2, .course h2, .faq h2, .pause h2, .transformation-heading h2 { font-size: clamp(36px, 10vw, 47px); }
+  html[lang=kn] h2 { font-size: clamp(26px, 7.5vw, 32px); line-height: 1.6; }
+  .section p, .card-copy p, .audience-grid p, .curriculum details p { font-size: 15px; line-height: 1.85; }
+  .section .eyebrow { margin-bottom: 18px; }
+  .section-heading { margin-bottom: 28px; }
+  .button { min-height: 52px; padding: 15px 20px; font-size: 14px; gap: 15px; max-width: 100%; }
+  .hero .button, .course .button { width: 100%; }
+  .text-link { min-height: 44px; font-size: 14px; }
+  .challenge-grid li, .comparison-card li { font-size: 14px; line-height: 1.8; }
+  .challenge-grid li { padding: 16px; gap: 13px; }
+  .challenge-grid li > span:last-child, .comparison-card li > span:last-child { min-width: 0; overflow-wrap: break-word; }
+  .challenge-end p, .course-intro .course-note, .form-note { font-size: 12px; }
+  .comparison { gap: 18px; }
+  .comparison-arrow { position: static; justify-self: center; transform: rotate(90deg); box-shadow: none; }
+  .comparison-card { padding: 24px 20px; }
+  .comparison-card li { padding: 12px 0; min-height: 68px; align-items: flex-start; }
+  .comparison-label { font-size: 10px; line-height: 1.8; }
+  .compare-icon { width: 36px; height: 36px; }
+  .audience-grid { grid-template-columns: 1fr; gap: 24px; }
+  .audience-grid h3, html[lang=kn] .audience-grid h3 { font-size: 25px; }
+  .art { height: 220px; }
+  .card-copy { padding: 25px; }
+  .values { gap: 13px; }
+  .values b { font-size: 12px; overflow-wrap: break-word; }
+  .course-tags span { font-size: 12px; }
+  summary, .faq summary { font-size: 15px; gap: 12px; min-height: 56px; }
+  summary b { min-width: 0; }
+  summary i { flex-shrink: 0; }
+  .certificate { gap: 15px; }
+  .certificate b { font-size: 15px; }
+  .certificate p { font-size: 13px; }
+  label { font-size: 14px; }
+  input, select, textarea { font-size: 16px; min-height: 50px; max-width: 100%; }
+  textarea { min-height: 115px; }
+  .submit { font-size: 14px; }
+  .contact-phone { min-height: 44px; }
+  footer { padding: 42px 6% calc(85px + env(safe-area-inset-bottom, 0px)); }
+  .footer-bottom { font-size: 11px; }
+  .footer-top > a:last-child { min-height: 44px; display: flex; align-items: center; }
+  .whatsapp { width: 52px; height: 52px; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); }
+  html[lang=kn] header .brand b { font-size: 16px; }
+  html[lang=kn] header nav a { font-size: 11px; }
+}
+@media (hover: none) {
+  .path-card:hover, .challenge-grid li:hover, .button:hover { transform: none; }
+}

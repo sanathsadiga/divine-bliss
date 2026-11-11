@@ -72,3 +72,25 @@ main, section, article, form, .intro-grid > *, .course > *, .contact > * { min-w
 @media (hover: none) {
   .path-card:hover, .challenge-grid li:hover, .button:hover { transform: none; }
 }
+
+/* Community reviews: three cards above two, stacked for comfortable phone reading. */
+.testimonials { background: #f0eee6; }
+.testimonials .section-heading > p { max-width: 310px; }
+.testimonial-grid { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 24px; }
+.testimonial-card { grid-column: span 2; display: flex; flex-direction: column; margin: 0; padding: 30px; background: #faf8f2; border: 1px solid #dedbd0; border-radius: 3px; }
+.testimonial-card:nth-child(n+4) { grid-column: span 3; }
+.review-rating { color: #a7803b; letter-spacing: 3px; font-size: 16px; margin-bottom: 22px; }
+.testimonial-card blockquote { margin: 0 0 28px; flex: 1; }
+.testimonial-card blockquote p { margin: 0; color: #526052; font-size: 14px; line-height: 1.9; font-style: italic; }
+.testimonial-card blockquote p::before { content: '“'; }
+.testimonial-card blockquote p::after { content: '”'; }
+.testimonial-card figcaption { display: flex; align-items: center; gap: 13px; }
+.review-avatar { display: grid; place-items: center; flex-shrink: 0; width: 44px; height: 44px; border: 1px solid #c9b991; border-radius: 50%; background: #e8e9dc; color: #65724f; font-family: 'Cormorant Garamond',serif; font-size: 20px; }
+.review-author b { display: block; font-size: 13px; font-weight: 600; }
+.review-city { display: block; color: #8b7549; font-size: 12px; }
+.testimonial-note { display: flex; align-items: center; justify-content: space-between; gap: 35px; margin-top: 28px; }
+.testimonial-note p { max-width: 750px; font-size: 11px; margin: 0; }
+.testimonial-note a { flex-shrink: 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media(max-width:1050px) { .testimonial-card { padding: 24px; } .testimonial-grid { gap: 18px; } .testimonial-note { align-items: flex-start; flex-direction: column; gap: 15px; } }
+@media(max-width:700px) { .testimonial-grid { grid-template-columns: minmax(0,1fr); gap: 18px; } .testimonial-card, .testimonial-card:nth-child(n+4) { grid-column: auto; padding: 25px; } .testimonial-card blockquote p { font-size: 15px; } .review-author b { font-size: 14px; } .review-city { font-size: 13px; } .testimonial-note p { font-size: 12px; } }

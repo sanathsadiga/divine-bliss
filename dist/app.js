@@ -55,6 +55,33 @@ Object.assign(kn, {
   "lesson5": "ಪ್ರಮಾಣೀಕರಣ ಪ್ರಕ್ರಿಯೆ",
   "lesson5Desc": "ತರಬೇತಿ ಪೂರ್ಣಗೊಳಿಸುವ ಮತ್ತು ಪ್ರಮಾಣಪತ್ರ ಪಡೆಯುವ ಪ್ರಕ್ರಿಯೆಯನ್ನು ತಿಳಿಯಿರಿ. ಸೇರುವ ಮೊದಲು ಭಾಗವಹಿಸುವಿಕೆಯ ಅವಶ್ಯಕತೆಗಳ ಬಗ್ಗೆ ವಿಚಾರಿಸಿ."
 });
+Object.assign(kn, {
+  "reviewsEye": "ನಮ್ಮ ಸಮುದಾಯದ ಅನುಭವಗಳು",
+  "reviewsTitle": "ವೈಯಕ್ತಿಕ ಪಯಣಗಳು.<br><em>ಅವರದೇ ಮಾತುಗಳಲ್ಲಿ.</em>",
+  "reviewsIntro": "ಕರ್ನಾಟಕದ ವಿವಿಧ ನಗರಗಳ ಕಲಿಕಾರ್ಥಿಗಳು ಹಂಚಿಕೊಂಡ ಅನುಭವಗಳು.",
+  "reviewRating0": "5 ರಲ್ಲಿ 5 ನಕ್ಷತ್ರಗಳು",
+  "reviewQuote0": "Reiki ಕಲಿತ ನಂತರ ನನ್ನ ಜೀವನ ಸಂಪೂರ್ಣ ಬದಲಾಯಿತು. ವರ್ಷಗಳ ಒತ್ತಡ ಕೇವಲ ಒಂದು ತಿಂಗಳಲ್ಲಿ ಕಡಿಮೆಯಾಯಿತು. ಈ ತರಬೇತಿ ನನ್ನ ಜೀವನದ ಅತ್ಯುತ್ತಮ ನಿರ್ಧಾರ!",
+  "reviewName0": "ಪ್ರಿಯಾ ಶರ್ಮಾ",
+  "reviewCity0": "ಬೆಂಗಳೂರು",
+  "reviewRating1": "5 ರಲ್ಲಿ 5 ನಕ್ಷತ್ರಗಳು",
+  "reviewQuote1": "ನಾನು Anxiety ಯಿಂದ ತುಂಬಾ ಕಷ್ಟ ಪಡುತ್ತಿದ್ದೆ. Reiki ಕಲಿತ ನಂತರ ಮನಸ್ಸು ಶಾಂತವಾಯಿತು. ಈಗ ನಾನು ಇತರರಿಗೂ Healing ಮಾಡುತ್ತಿದ್ದೇನೆ!",
+  "reviewName1": "ರವಿ ಕುಮಾರ್",
+  "reviewCity1": "ಮೈಸೂರು",
+  "reviewRating2": "5 ರಲ್ಲಿ 5 ನಕ್ಷತ್ರಗಳು",
+  "reviewQuote2": "ಮೊದಲು ನಂಬಿಕೆ ಇರಲಿಲ್ಲ, ಆದರೆ ಒಂದು session ನಂತರ ವ್ಯತ್ಯಾಸ ಅನ್ನಿಸಿತು. ಈಗ ನನ್ನ ಇಡೀ ಕುಟುಂಬ Reiki ಬಳಸುತ್ತದೆ!",
+  "reviewName2": "ಕವಿತಾ ರೆಡ್ಡಿ",
+  "reviewCity2": "ಹುಬ್ಬಳ್ಳಿ",
+  "reviewRating3": "5 ರಲ್ಲಿ 5 ನಕ್ಷತ್ರಗಳು",
+  "reviewQuote3": "ನನ್ನ ಮಗಳ ನಿದ್ರೆ ಸಮಸ್ಯೆ Reiki ಯಿಂದ ಸರಿಯಾಯಿತು. ಈ ₹99 ತರಬೇತಿ ₹99,000 ಮೌಲ್ಯದ ಜ್ಞಾನ ನೀಡಿತು!",
+  "reviewName3": "ಸುರೇಶ್ ಪಾಟೀಲ್",
+  "reviewCity3": "ಶಿವಮೊಗ್ಗ",
+  "reviewRating4": "5 ರಲ್ಲಿ 5 ನಕ್ಷತ್ರಗಳು",
+  "reviewQuote4": "Overthinking ನಿಂದ ಮುಕ್ತಿ ಸಿಕ್ಕಿತು. ಮನಸ್ಸು ಈಗ ಸ್ಥಿರ, ಜೀವನ ಸ್ಪಷ್ಟ. Reiki ನಿಜವಾಗಿಯೂ ಕೆಲಸ ಮಾಡುತ್ತದೆ!",
+  "reviewName4": "ಅನಿತಾ ಗೌಡ",
+  "reviewCity4": "ಬೆಂಗಳೂರು",
+  "reviewsNote": "ಹಿಂದಿನ ವೆಬ್‌ಸೈಟ್‌ನ ಈ ಅಭಿಪ್ರಾಯಗಳು ವೈಯಕ್ತಿಕ ಅನುಭವಗಳನ್ನು ವಿವರಿಸುತ್ತವೆ; ಇವು ದೃಢೀಕೃತ ವೈದ್ಯಕೀಯ ಫಲಿತಾಂಶಗಳು ಅಥವಾ ಖಚಿತ ಫಲಿತಾಂಶಗಳ ಭರವಸೆಯಲ್ಲ. ಅಭಿಪ್ರಾಯದಲ್ಲಿ ಉಲ್ಲೇಖಿಸಿದ ಶುಲ್ಕ ಹಿಂದಿನದು; ಪ್ರಸ್ತುತ ಶುಲ್ಕಕ್ಕಾಗಿ ವಿಚಾರಿಸಿ.",
+  "reviewsCta": "ನಿಮ್ಮ ಸ್ವಂತ ಪಯಣ ಆರಂಭಿಸಿ"
+});
 const english = {};
 document.querySelectorAll('[data-t]').forEach(el => english[el.dataset.t] = el.innerHTML);
 document.querySelectorAll('[data-placeholder]').forEach(el => english[el.dataset.placeholder] = el.placeholder);
@@ -97,5 +124,5 @@ document.querySelector('#enquiry-form').addEventListener('submit', event => {
 document.querySelectorAll('input').forEach(el => el.addEventListener('input', () => el.setCustomValidity('')));
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const observer = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }), { threshold: 0.08 });
-  document.querySelectorAll('.intro-grid,.values,.section-heading,.challenge-grid,.transformation-heading,.comparison-card,.audience-intro,.audience-grid article,.path-card,.course-intro,.curriculum,.pause h2,.contact>div,.contact form,.faq>div').forEach(el => { el.classList.add('reveal'); observer.observe(el); });
+  document.querySelectorAll('.intro-grid,.values,.section-heading,.challenge-grid,.transformation-heading,.comparison-card,.audience-intro,.audience-grid article,.testimonial-card,.path-card,.course-intro,.curriculum,.pause h2,.contact>div,.contact form,.faq>div').forEach(el => { el.classList.add('reveal'); observer.observe(el); });
 }

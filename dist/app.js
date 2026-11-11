@@ -82,6 +82,7 @@ Object.assign(kn, {
   "reviewsNote": "ಹಿಂದಿನ ವೆಬ್‌ಸೈಟ್‌ನ ಈ ಅಭಿಪ್ರಾಯಗಳು ವೈಯಕ್ತಿಕ ಅನುಭವಗಳನ್ನು ವಿವರಿಸುತ್ತವೆ; ಇವು ದೃಢೀಕೃತ ವೈದ್ಯಕೀಯ ಫಲಿತಾಂಶಗಳು ಅಥವಾ ಖಚಿತ ಫಲಿತಾಂಶಗಳ ಭರವಸೆಯಲ್ಲ. ಅಭಿಪ್ರಾಯದಲ್ಲಿ ಉಲ್ಲೇಖಿಸಿದ ಶುಲ್ಕ ಹಿಂದಿನದು; ಪ್ರಸ್ತುತ ಶುಲ್ಕಕ್ಕಾಗಿ ವಿಚಾರಿಸಿ.",
   "reviewsCta": "ನಿಮ್ಮ ಸ್ವಂತ ಪಯಣ ಆರಂಭಿಸಿ"
 });
+Object.assign(kn,{"announcement":"ಧ್ಯಾನ, ರೇಖಿ ಮತ್ತು ಆಂತರಿಕ ಬೆಳವಣಿಗೆಗೆ ಒಂದು ತಾಣ","announcementCta":"ನಿಮ್ಮ ಆರಂಭವನ್ನು ಕಂಡುಕೊಳ್ಳಿ","imageCaption":"ನೆಮ್ಮದಿಯ ಒಂದು ಕ್ಷಣ.","imageCaptionSub":"ಜೀವನದ ಒಂದು ಅಭ್ಯಾಸ.","ribbon1":"ಧ್ಯಾನ","ribbon2":"ಆತ್ಮಾನ್ವೇಷಣೆ","ribbon3":"ರೇಖಿ ಕಲಿಕೆ","ribbon4":"ಜಾಗೃತ ಜೀವನ","photoStamp":"ಮತ್ತೆ ಸಂಪರ್ಕಿಸಿ.<br>ಹೊಸದಾಗಿ ಅರಿಯಿರಿ.","courseVisual":"ನಿಮ್ಮ ಬೆಳವಣಿಗೆಯ ತಾಣ"});
 const english = {};
 document.querySelectorAll('[data-t]').forEach(el => english[el.dataset.t] = el.innerHTML);
 document.querySelectorAll('[data-placeholder]').forEach(el => english[el.dataset.placeholder] = el.placeholder);

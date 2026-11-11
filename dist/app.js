@@ -1,0 +1,47 @@
+const kn = {
+skip:'ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ',brand:'ಡಿವೈನ್ ಬ್ಲಿಸ್',foundation:'ಫೌಂಡೇಶನ್ (ರಿ)',navAbout:'ನಮ್ಮ ತತ್ವ',navPath:'ನಿಮ್ಮ ಪಥ',navCourse:'ರೇಖಿ ತರಬೇತಿ',begin:'ನಿಮ್ಮ ಪಯಣ ಆರಂಭಿಸಿ',heroEye:'ವಿರಮಿಸಿ. ಉಸಿರಾಡಿ. ನಿಮ್ಮನ್ನು ಅರಿಯಿರಿ.',heroTitle:'ನಿಮ್ಮ ಶಾಂತಿಯನ್ನು ಕಂಡುಕೊಳ್ಳಿ.',heroItalic:'ನಿಮ್ಮನ್ನು ನೀವು ಅರಿಯಿರಿ.',heroDesc:'ಧ್ಯಾನ, ಅಧ್ಯಾತ್ಮ ಮತ್ತು ರೇಖಿಯ ಮೂಲಕ ಒಂದು ಸೌಮ್ಯ ಪಯಣ. ಹೆಚ್ಚು ಜಾಗೃತ ಮತ್ತು ಸಮತೋಲನದ ಜೀವನಕ್ಕೆ ನಿಮ್ಮೊಳಗೆ ಜಾಗ ಮಾಡಿಕೊಳ್ಳಿ.',explore:'ಪಯಣವನ್ನು ಅನ್ವೇಷಿಸಿ',heroNote:'ಜ್ಞಾನದಲ್ಲಿ ಬೇರೂರಿ. ನಿತ್ಯ ಜೀವನದಲ್ಲಿ ಅಭ್ಯಾಸ ಮಾಡಿ.',heroLocation:'ಬೆಂಗಳೂರು, ಭಾರತ · ಎಲ್ಲರಿಗೂ ಸ್ವಾಗತ',scroll:'ಇನ್ನಷ್ಟು ತಿಳಿಯಿರಿ',vertical:'ನಿಮ್ಮ ಅಂತರಂಗಕ್ಕೆ ಇನ್ನಷ್ಟು ಹತ್ತಿರ',introEye:'ಪಯಣ ನಿಮ್ಮೊಳಗೇ ಆರಂಭವಾಗುತ್ತದೆ',introTitle:'ಶಾಂತ ಮನಸ್ಸು.',introItalic:'ಸಾರ್ಥಕ ಬದುಕು.',introLead:'ಸದಾ ಏನನ್ನಾದರೂ ಮಾಡಲು ಹೇಳುವ ಜಗತ್ತಿನಲ್ಲಿ, ಸುಮ್ಮನೆ ಇರುವುದಕ್ಕೂ ನಿಮಗೆ ಅವಕಾಶ ನೀಡಿ.',introDesc:'ಡಿವೈನ್ ಬ್ಲಿಸ್ ಫೌಂಡೇಶನ್‌ನಲ್ಲಿ ಆಧ್ಯಾತ್ಮಿಕ ಅನ್ವೇಷಣೆ, ಧ್ಯಾನ ಮತ್ತು ಅಡ್ವಾನ್ಸ್ಡ್ ರೇಖಿ ಕಲಿಕೆಯನ್ನು ಒಟ್ಟುಗೂಡಿಸುತ್ತೇವೆ. ನಿಮ್ಮನ್ನು ಅರಿಯಲು, ಜಾಗೃತಿಯನ್ನು ಬೆಳೆಸಲು ಮತ್ತು ನಿತ್ಯ ಜೀವನದಲ್ಲಿ ಅಭ್ಯಾಸವನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳಲು ಆತ್ಮೀಯ ವಾತಾವರಣ.',findPath:'ನಿಮ್ಮ ಪಥವನ್ನು ಕಂಡುಕೊಳ್ಳಿ',value1:'ಮುಕ್ತ ಮನಸ್ಸಿನಿಂದ ಕಲಿಯಿರಿ',value2:'ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ ಅಭ್ಯಾಸ ಮಾಡಿ',value3:'ನಿಮ್ಮದೇ ವೇಗದಲ್ಲಿ ಬೆಳೆಯಿರಿ',pathEye:'ಹಲವು ಮಾರ್ಗಗಳು. ಒಂದು ಪಯಣ.',pathTitle:'ನಿಮ್ಮ ಅಂತರಂಗಕ್ಕೆ ಮರಳಿ.',pathDesc:'ನೀವು ಹೊಸದಾಗಿ ಆರಂಭಿಸುತ್ತಿರಲಿ ಅಥವಾ ಅಭ್ಯಾಸವನ್ನು ಆಳಗೊಳಿಸುತ್ತಿರಲಿ, ಇಲ್ಲಿ ನಿಮಗಾಗಿ ಒಂದು ಸ್ಥಾನವಿದೆ.',medEye:'ಈ ಕ್ಷಣದಲ್ಲಿ ಇರುವ ಕಲೆ',medTitle:'ಧ್ಯಾನ',medDesc:'ನಿಧಾನಿಸಿ, ನಿಮ್ಮ ಉಸಿರನ್ನು ಗಮನಿಸಿ ಮತ್ತು ಜಾಗೃತ ಅಭ್ಯಾಸದ ಮೂಲಕ ಶಾಂತಿಗೆ ಅವಕಾಶ ನೀಡಿ.',learn:'ಈ ಮಾರ್ಗವನ್ನು ಅನ್ವೇಷಿಸಿ',reikiEye:'ಸಮತೋಲನದ ಅಭ್ಯಾಸ',reikiTitle:'ಅಡ್ವಾನ್ಸ್ಡ್ ರೇಖಿ',reikiDesc:'ಸಾಂಪ್ರದಾಯಿಕ ಶಕ್ತಿ ಅಭ್ಯಾಸಗಳು, ಸ್ವಯಂ ಅಭ್ಯಾಸದ ವಿಧಾನಗಳು ಮತ್ತು ರೇಖಿಯ ಮೂಲತತ್ವಗಳನ್ನು ತಿಳಿಯಿರಿ.',spiritEye:'ಅಂತರಂಗದ ಜ್ಞಾನ',spiritTitle:'ಅಧ್ಯಾತ್ಮ',spiritDesc:'ಆತ್ಮಾವಲೋಕನ, ಆಧ್ಯಾತ್ಮಿಕ ಅರಿವು ಮತ್ತು ದೈನಂದಿನ ಜೀವನದೊಂದಿಗೆ ಆಳವಾದ ಸಂಬಂಧಕ್ಕೆ ಆಹ್ವಾನ.',courseEye:'ಕಲಿಯಿರಿ. ಅನುಭವಿಸಿ. ಅಳವಡಿಸಿಕೊಳ್ಳಿ.',courseTitle:'ಪ್ರಾಚೀನ ಅಭ್ಯಾಸ.',courseItalic:'ಹೊಸ ಆರಂಭ.',courseDesc:'ನೇರ ಆನ್‌ಲೈನ್ ವೆಬಿನಾರ್ ಮೂಲಕ ಅಡ್ವಾನ್ಸ್ಡ್ ರೇಖಿ ಹೀಲಿಂಗ್ ತರಬೇತಿಯನ್ನು ಪರಿಚಯಿಸಿಕೊಳ್ಳಿ. ಆರಂಭಿಕರು ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಆಸಕ್ತರಿಗೆ ಮನೆಯಲ್ಲಿಯೇ ಕಲಿಯುವ ಅವಕಾಶ.',tag1:'ಆನ್‌ಲೈನ್ ಕಲಿಕೆ',tag2:'ಕನ್ನಡದಲ್ಲಿ ಮಾರ್ಗದರ್ಶನ',tag3:'ಆರಂಭಿಕರಿಗೆ ಸ್ವಾಗತ',courseCta:'ತರಬೇತಿಯ ಬಗ್ಗೆ ವಿಚಾರಿಸಿ',courseNote:'ಮುಂದಿನ ಅಧಿವೇಶನ, ಶುಲ್ಕ ಮತ್ತು ವೇಳಾಪಟ್ಟಿಯ ಬಗ್ಗೆ ನಮ್ಮನ್ನು ಕೇಳಿ.',curriculum:'ನಿಮ್ಮ ಕಲಿಕೆಯ ಪಯಣ',lesson1:'ರೇಖಿ ಮೂಲತತ್ವಗಳು ಮತ್ತು ಇತಿಹಾಸ',lesson1Desc:'ರೇಖಿಯ ಉಗಮ, ತತ್ವಗಳು ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ದೃಷ್ಟಿಕೋನದ ಪರಿಚಯದಿಂದ ಆರಂಭಿಸಿ.',lesson2:'ಶಕ್ತಿ ಸಕ್ರಿಯಗೊಳಿಸುವ ತಂತ್ರಗಳು',lesson2Desc:'ಮಾರ್ಗದರ್ಶನದೊಂದಿಗೆ ತರಬೇತಿಯಲ್ಲಿ ಪರಿಚಯಿಸುವ ಶಕ್ತಿ ಅಭ್ಯಾಸಗಳನ್ನು ಅನ್ವೇಷಿಸಿ.',lesson3:'ಸ್ವಯಂ ಅಭ್ಯಾಸದ ವಿಧಾನಗಳು',lesson3Desc:'ವೈಯಕ್ತಿಕ ಅಭ್ಯಾಸವನ್ನು ರೂಪಿಸಿ, ನಿತ್ಯ ಜೀವನದಲ್ಲಿ ಅದನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳುವುದನ್ನು ಕಲಿಯಿರಿ.',lesson4:'ಇತರರೊಂದಿಗೆ ಅಭ್ಯಾಸ',lesson4Desc:'ಕಾಳಜಿ ಮತ್ತು ಗೌರವದೊಂದಿಗೆ ಇತರರಿಗೆ ರೇಖಿ ಅಭ್ಯಾಸ ನೀಡುವ ತತ್ವಗಳನ್ನು ಕಲಿಯಿರಿ.',certTitle:'ನಿಮ್ಮ ಕಲಿಕೆಯನ್ನು ಸಂಭ್ರಮಿಸಿ',certDesc:'ತರಬೇತಿ ಪೂರ್ಣಗೊಳಿಸಿದವರಿಗೆ ಪ್ರಮಾಣಪತ್ರ.',pauseEye:'ನಿಮಗಾಗಿ ಒಂದು ಕ್ಷಣ',pauseTitle:'ನಿಮ್ಮ ಹೊಸ ಅಧ್ಯಾಯವು<br>ಒಂದು ಉಸಿರಿನಿಂದ ಆರಂಭವಾಗುತ್ತದೆ.',breathe:'ನಿಧಾನವಾಗಿ<br>ಉಸಿರಾಡಿ',pauseDesc:'ನಿಮ್ಮ ಭುಜಗಳನ್ನು ಸಡಿಲಗೊಳಿಸಿ. ಆರಾಮವಾಗಿ ಉಸಿರಾಡಿ.<br>ಈ ಕ್ಷಣವಷ್ಟೇ ಸಾಕಾಗಲಿ.',contactEye:'ಮೊದಲ ಹೆಜ್ಜೆ ಇಡೋಣ',contactTitle:'ನಿಮ್ಮ ಪಯಣ.',contactItalic:'ನಮ್ಮ ಮಾರ್ಗದರ್ಶನ.',contactDesc:'ರೇಖಿಯ ಬಗ್ಗೆ ಕುತೂಹಲವಿದೆಯೇ? ಎಲ್ಲಿಂದ ಆರಂಭಿಸಬೇಕೆಂದು ಯೋಚಿಸುತ್ತಿದ್ದೀರಾ? ನಿಮ್ಮ ಬಗ್ಗೆ ಸ್ವಲ್ಪ ತಿಳಿಸಿ. ನಿಮಗೆ ಮಾರ್ಗದರ್ಶನ ನೀಡಲು ನಾವು ಸಿದ್ಧರಿದ್ದೇವೆ.',place:'ಬೆಂಗಳೂರು, ಕರ್ನಾಟಕ, ಭಾರತ',name:'ನಿಮ್ಮ ಹೆಸರು',namePh:'ಪೂರ್ಣ ಹೆಸರು',phone:'ದೂರವಾಣಿ ಸಂಖ್ಯೆ',phonePh:'ನಿಮ್ಮ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ',interest:'ನನಗೆ ಆಸಕ್ತಿ ಇರುವ ವಿಷಯ',optionReiki:'ಅಡ್ವಾನ್ಸ್ಡ್ ರೇಖಿ ತರಬೇತಿ',optionMed:'ಧ್ಯಾನ',optionSpirit:'ಅಧ್ಯಾತ್ಮ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ಕಲಿಕೆ',optionWebinar:'ನೇರ ವೆಬಿನಾರ್',optionGeneral:'ಸಾಮಾನ್ಯ ವಿಚಾರಣೆ',message:'ನೀವು ಏನನ್ನು ತಿಳಿಯಲು ಬಯಸುತ್ತೀರಿ? (ಐಚ್ಛಿಕ)',messagePh:'ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳನ್ನು ಇಲ್ಲಿ ಬರೆಯಿರಿ…',privacy:'ನಿಮ್ಮ ವಿವರಗಳನ್ನು ವಾಟ್ಸ್ಆ್ಯಪ್ ಸಂದೇಶದಲ್ಲಿ ಸೇರಿಸಲಾಗುತ್ತದೆ. ಕಳುಹಿಸುವ ಮೊದಲು ನೀವು ಅದನ್ನು ಪರಿಶೀಲಿಸಬಹುದು.',send:'ವಾಟ್ಸ್ಆ್ಯಪ್‌ನಲ್ಲಿ ಮುಂದುವರಿಯಿರಿ',faqEye:'ಇನ್ನಷ್ಟು ಸ್ಪಷ್ಟತೆಗಾಗಿ',faqTitle:'ಆರಂಭಿಸುವ ಮುನ್ನ.',faq1:'ಹಿಂದಿನ ಅನುಭವ ಅಗತ್ಯವಿದೆಯೇ?',faq1a:'ಇಲ್ಲ. ಆರಂಭಿಕರು, ಆಧ್ಯಾತ್ಮಿಕ ಆಸಕ್ತರು ಹಾಗೂ ಧ್ಯಾನ ಅಥವಾ ಯೋಗದಲ್ಲಿ ಆಸಕ್ತಿ ಇರುವ ಎಲ್ಲರಿಗೂ ಸ್ವಾಗತ.',faq2:'ನಾನು ಮನೆಯಿಂದಲೇ ಸೇರಬಹುದೇ?',faq2a:'ಹೌದು. ನೇರ ಆನ್‌ಲೈನ್ ವೆಬಿನಾರ್‌ಗೆ ಮನೆಯಿಂದಲೇ ಸೇರಬಹುದು. ಅಧಿವೇಶನದ ವಿವರಗಳು ಮತ್ತು ಸೇರುವ ಸೂಚನೆಗಳಿಗಾಗಿ ವಾಟ್ಸ್ಆ್ಯಪ್‌ನಲ್ಲಿ ಸಂಪರ್ಕಿಸಿ.',faq3:'ತರಬೇತಿ ಕನ್ನಡದಲ್ಲಿ ಲಭ್ಯವಿದೆಯೇ?',faq3a:'ಕನ್ನಡದಲ್ಲಿ ಮಾರ್ಗದರ್ಶನ ಲಭ್ಯವಿದೆ. ನೀವು ಬಯಸುವ ಅಧಿವೇಶನದ ಭಾಷಾ ಆಯ್ಕೆಗಳ ಬಗ್ಗೆ ವಿಚಾರಿಸಿ.',faq4:'ರೇಖಿ ವೈದ್ಯಕೀಯ ಆರೈಕೆಗೆ ಪರ್ಯಾಯವೇ?',faq4a:'ಇಲ್ಲ. ರೇಖಿ ಒಂದು ಪೂರಕ ಆಧ್ಯಾತ್ಮಿಕ ಅಭ್ಯಾಸ, ವೈದ್ಯಕೀಯ ಚಿಕಿತ್ಸೆ ಅಲ್ಲ. ಇದು ವೃತ್ತಿಪರ ವೈದ್ಯಕೀಯ ಅಥವಾ ಮಾನಸಿಕ ಆರೋಗ್ಯ ಆರೈಕೆಗೆ ಪರ್ಯಾಯವಲ್ಲ. ವೈಯಕ್ತಿಕ ಅನುಭವಗಳು ಭಿನ್ನವಾಗಿರುತ್ತವೆ.',footerLine:'ಸ್ವಲ್ಪ ಶಾಂತಿ. ಆಳವಾದ ಸಂಪರ್ಕ.',footerContact:'ಸಂಪರ್ಕಿಸೋಣ ↗',copyright:'© 2026 ಡಿವೈನ್ ಬ್ಲಿಸ್ ಫೌಂಡೇಶನ್ (ರಿ). ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.',footerLocation:'ಸದುದ್ದೇಶದೊಂದಿಗೆ, ಬೆಂಗಳೂರಿನಿಂದ.'
+};
+const english = {};
+document.querySelectorAll('[data-t]').forEach(el => english[el.dataset.t] = el.innerHTML);
+document.querySelectorAll('[data-placeholder]').forEach(el => english[el.dataset.placeholder] = el.placeholder);
+let language = 'en';
+function setLanguage(lang) {
+  language = lang === 'kn' ? 'kn' : 'en';
+  const copy = language === 'kn' ? kn : english;
+  document.documentElement.lang = language;
+  document.querySelectorAll('[data-t]').forEach(el => { el.innerHTML = copy[el.dataset.t] ?? english[el.dataset.t]; });
+  document.querySelectorAll('[data-placeholder]').forEach(el => { el.placeholder = copy[el.dataset.placeholder]; });
+  document.querySelectorAll('[data-lang]').forEach(el => el.setAttribute('aria-pressed', String(el.dataset.lang === language)));
+  document.querySelector('#form-status').textContent = '';
+  document.querySelector('.whatsapp').setAttribute('aria-label', language === 'kn' ? 'ವಾಟ್ಸ್ಆ್ಯಪ್‌ನಲ್ಲಿ ಸಂಪರ್ಕಿಸಿ' : 'Chat on WhatsApp');
+  document.title = language === 'kn' ? 'ಡಿವೈನ್ ಬ್ಲಿಸ್ ಫೌಂಡೇಶನ್ | ಅಂತರಂಗದ ಪಯಣ' : 'Divine Bliss Foundation | A journey within';
+  try { localStorage.setItem('divine-bliss-language', language); } catch {}
+}
+document.querySelectorAll('[data-lang]').forEach(el => el.addEventListener('click', () => setLanguage(el.dataset.lang)));
+try { setLanguage(localStorage.getItem('divine-bliss-language') || 'en'); } catch { setLanguage('en'); }
+document.querySelectorAll('[data-interest]').forEach(el => el.addEventListener('click', () => { document.querySelector('#interest').value = el.dataset.interest; }));
+document.querySelector('#enquiry-form').addEventListener('submit', event => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const name = form.elements.name.value.trim();
+  const phone = form.elements.phone.value.trim();
+  form.elements.name.setCustomValidity(name ? '' : (language === 'kn' ? 'ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹೆಸರು ನಮೂದಿಸಿ.' : 'Please enter your name.'));
+  form.elements.phone.setCustomValidity(phone.replace(/\D/g, '').length >= 10 ? '' : (language === 'kn' ? 'ಸರಿಯಾದ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ.' : 'Please enter a valid phone number.'));
+  if (!form.reportValidity()) return;
+  const topic = form.elements.interest.selectedOptions[0].textContent;
+  const message = language === 'kn'
+    ? `ನಮಸ್ಕಾರ ಡಿವೈನ್ ಬ್ಲಿಸ್ ಫೌಂಡೇಶನ್,\n\nಹೆಸರು: ${name}\nದೂರವಾಣಿ: ${phone}\nಆಸಕ್ತಿ: ${topic}\nಭಾಷೆ: ಕನ್ನಡ\nಪ್ರಶ್ನೆ: ${form.elements.message.value.trim() || 'ದಯವಿಟ್ಟು ಹೆಚ್ಚಿನ ವಿವರಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.'}`
+    : `Hello Divine Bliss Foundation,\n\nName: ${name}\nPhone: ${phone}\nInterested in: ${topic}\nPreferred language: English\nMessage: ${form.elements.message.value.trim() || 'Please share more details.'}`;
+  const url = 'https://wa.me/917760574999?text=' + encodeURIComponent(message);
+  const link = document.createElement('a');
+  link.href = url; link.target = '_blank'; link.rel = 'noopener';
+  link.textContent = language === 'kn' ? 'ವಾಟ್ಸ್ಆ್ಯಪ್ ತೆರೆಯಲು ಇಲ್ಲಿ ಒತ್ತಿ ↗' : 'Open your WhatsApp message ↗';
+  const status = document.querySelector('#form-status');
+  status.replaceChildren(link);
+  link.click();
+});
+document.querySelectorAll('input').forEach(el => el.addEventListener('input', () => el.setCustomValidity('')));
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }), { threshold: 0.08 });
+  document.querySelectorAll('.intro-grid,.values,.section-heading,.path-card,.course-intro,.curriculum,.pause h2,.contact>div,.contact form,.faq>div').forEach(el => { el.classList.add('reveal'); observer.observe(el); });
+}

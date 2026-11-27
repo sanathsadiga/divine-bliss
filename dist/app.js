@@ -92,6 +92,8 @@ function setLanguage(lang) {
   const copy = language === 'kn' ? kn : english;
   document.documentElement.lang = language;
   document.querySelectorAll('[data-t]').forEach(el => { el.innerHTML = copy[el.dataset.t] ?? english[el.dataset.t]; });
+  document.querySelectorAll('.contact-us-label').forEach(label => { label.textContent = language === 'kn' ? '\u0cb8\u0c82\u0caa\u0cb0\u0ccd\u0c95\u0cbf\u0cb8\u0cbf' : 'Contact Us'; });  const contactNav = document.querySelector('[data-t="navContact"]');
+  if (contactNav) contactNav.textContent = language === 'kn' ? '\u0cb8\u0c82\u0caa\u0cb0\u0ccd\u0c95\u0cbf\u0cb8\u0cbf' : 'Contact Us';
   document.querySelectorAll('[data-placeholder]').forEach(el => { el.placeholder = copy[el.dataset.placeholder]; });
   document.querySelectorAll('[data-lang]').forEach(el => el.setAttribute('aria-pressed', String(el.dataset.lang === language)));
   document.querySelector('#form-status').textContent = '';
@@ -114,7 +116,7 @@ document.querySelector('#enquiry-form').addEventListener('submit', event => {
   const message = language === 'kn'
     ? `ನಮಸ್ಕಾರ ಡಿವೈನ್ ಬ್ಲಿಸ್ ಫೌಂಡೇಶನ್,\n\nಹೆಸರು: ${name}\nದೂರವಾಣಿ: ${phone}\nಆಸಕ್ತಿ: ${topic}\nಭಾಷೆ: ಕನ್ನಡ\nಪ್ರಶ್ನೆ: ${form.elements.message.value.trim() || 'ದಯವಿಟ್ಟು ಹೆಚ್ಚಿನ ವಿವರಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ.'}`
     : `Hello Divine Bliss Foundation,\n\nName: ${name}\nPhone: ${phone}\nInterested in: ${topic}\nPreferred language: English\nMessage: ${form.elements.message.value.trim() || 'Please share more details.'}`;
-  const url = 'https://wa.me/917760574999?text=' + encodeURIComponent(message);
+  const url = 'https://wa.me/918660331889?text=' + encodeURIComponent(message);
   const link = document.createElement('a');
   link.href = url; link.target = '_blank'; link.rel = 'noopener';
   link.textContent = language === 'kn' ? 'ವಾಟ್ಸ್ಆ್ಯಪ್ ತೆರೆಯಲು ಇಲ್ಲಿ ಒತ್ತಿ ↗' : 'Open your WhatsApp message ↗';

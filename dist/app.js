@@ -122,6 +122,19 @@ Object.assign(kn, {
   "reviewsCta": "ನಿಮ್ಮ ಸ್ವಂತ ಪಯಣ ಆರಂಭಿಸಿ"
 });
 Object.assign(kn,{"announcement":"ಧ್ಯಾನ, ರೇಖಿ ಮತ್ತು ಆಂತರಿಕ ಬೆಳವಣಿಗೆಗೆ ಒಂದು ತಾಣ","announcementCta":"ನಿಮ್ಮ ಆರಂಭವನ್ನು ಕಂಡುಕೊಳ್ಳಿ","imageCaption":"ನೆಮ್ಮದಿಯ ಒಂದು ಕ್ಷಣ.","imageCaptionSub":"ಜೀವನದ ಒಂದು ಅಭ್ಯಾಸ.","ribbon1":"ಧ್ಯಾನ","ribbon2":"ಆತ್ಮಾನ್ವೇಷಣೆ","ribbon3":"ರೇಖಿ ಕಲಿಕೆ","ribbon4":"ಜಾಗೃತ ಜೀವನ","photoStamp":"ಮತ್ತೆ ಸಂಪರ್ಕಿಸಿ.<br>ಹೊಸದಾಗಿ ಅರಿಯಿರಿ.","courseVisual":"ನಿಮ್ಮ ಬೆಳವಣಿಗೆಯ ತಾಣ"});
+Object.assign(kn, {
+  webinarTitle: 'ಕೇವಲ ₹99ಕ್ಕೆ ಲೈವ್ ವೆಬಿನಾರ್ ಸೇರಿ',
+  webinarIntro: 'ಡಿವೈನ್ ಬ್ಲಿಸ್ ಫೌಂಡೇಶನ್‌ನ ಲೈವ್ ಆನ್‌ಲೈನ್ ಅಧಿವೇಶನದಲ್ಲಿ ಅಡ್ವಾನ್ಸ್ಡ್ ರೇಕಿ ಹೀಲಿಂಗ್ ಬಗ್ಗೆ ತಿಳಿಯಿರಿ.',
+  webinarRegister: '₹99ಕ್ಕೆ ನೋಂದಾಯಿಸಿ',
+  webinarClose: 'ಮುಚ್ಚಿ',
+  webinarScan: '₹99 ಪಾವತಿಸಲು QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ. Google Pay (GPay), PhonePe ಮತ್ತು ಇತರ UPI ಆ್ಯಪ್‌ಗಳನ್ನು ಬಳಸಬಹುದು. ನೋಂದಣಿಗಾಗಿ ವಹಿವಾಟಿನ ಸಂಖ್ಯೆಯನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ.',
+  webinarPaid: 'ನಾನು ₹99 ಪಾವತಿಸಿದ್ದೇನೆ',
+  webinarDetails: 'ನಿಮ್ಮ ನೋಂದಣಿ ವಿವರಗಳು',
+  webinarEmail: 'ಇಮೇಲ್ ವಿಳಾಸ',
+  webinarTransaction: 'UPI ವಹಿವಾಟು ಐಡಿ ಅಥವಾ ಉಲ್ಲೇಖ ಸಂಖ್ಯೆ',
+  webinarSendNote: 'ನಿಮ್ಮ ಪಾವತಿಯನ್ನು ಪರಿಶೀಲಿಸಲು ವಾಟ್ಸ್ಆ್ಯಪ್‌ನಲ್ಲಿ ಸಂದೇಶವನ್ನು ನೋಡಿ ಕಳುಹಿಸಿ.',
+  webinarBack: 'ಪಾವತಿಗೆ ಹಿಂತಿರುಗಿ'
+});
 const english = {};
 document.querySelectorAll('[data-t]').forEach(el => english[el.dataset.t] = el.innerHTML);
 document.querySelectorAll('[data-placeholder]').forEach(el => english[el.dataset.placeholder] = el.placeholder);
@@ -168,6 +181,73 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   const observer = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); } }), { threshold: 0.08 });
   document.querySelectorAll('.intro-grid,.values,.section-heading,.challenge-grid,.transformation-heading,.comparison-card,.audience-intro,.audience-grid article,.testimonial-card,.path-card,.course-intro,.curriculum,.pause h2,.contact>div,.contact form,.faq>div').forEach(el => { el.classList.add('reveal'); observer.observe(el); });
 }
+
+const webinar = document.querySelector('#webinar');
+const webinarDialog = document.querySelector('#webinar-dialog');
+const webinarPayment = document.querySelector('#webinar-payment');
+const webinarRegistration = document.querySelector('#webinar-registration');
+const webinarPaid = document.querySelector('#webinar-paid');
+const whatsappUrl = document.querySelector('.whatsapp').href;
+
+let webinarReached = false;
+function checkWebinarVisibility() {
+  const bounds = webinar.getBoundingClientRect();
+  if (bounds.top < window.innerHeight && bounds.bottom > 0) webinarReached = true;
+}
+
+function openWebinar() {
+  if (!webinarDialog.open) webinarDialog.showModal();
+}
+
+window.addEventListener('scroll', checkWebinarVisibility, { passive: true });
+function scheduleWebinarPopup() {
+  checkWebinarVisibility();
+  window.setTimeout(() => {
+    checkWebinarVisibility();
+    window.removeEventListener('scroll', checkWebinarVisibility);
+    if (!webinarReached) openWebinar();
+  }, 3000);
+}
+if (document.readyState === 'complete') scheduleWebinarPopup();
+else window.addEventListener('load', scheduleWebinarPopup, { once: true });
+
+webinar.querySelector('[data-open-webinar]').addEventListener('click', () => {
+  webinarReached = true;
+  openWebinar();
+});
+webinarPaid.addEventListener('click', () => {
+  webinarPayment.hidden = true;
+  webinarRegistration.hidden = false;
+  document.querySelector('#webinar-details-title').focus();
+});
+webinarRegistration.querySelector('.webinar-back').addEventListener('click', () => {
+  webinarRegistration.hidden = true;
+  webinarPayment.hidden = false;
+  webinarPaid.focus();
+});
+webinarRegistration.addEventListener('submit', event => {
+  event.preventDefault();
+  const fields = webinarRegistration.elements;
+  const name = fields.name.value.trim();
+  const phone = fields.phone.value.trim();
+  const transaction = fields.transaction.value.trim();
+  fields.name.setCustomValidity(name ? '' : (language === 'kn' ? 'ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ.' : 'Enter your name.'));
+  fields.phone.setCustomValidity(/^[+0-9 ()-]+$/.test(phone) && /^\d{10,15}$/.test(phone.replace(/\D/g, ''))
+    ? '' : (language === 'kn' ? 'ಸರಿಯಾದ ದೂರವಾಣಿ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ.' : 'Enter a valid phone number.'));
+  fields.transaction.setCustomValidity(transaction ? '' : (language === 'kn' ? 'ವಹಿವಾಟಿನ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ.' : 'Enter your transaction reference.'));
+  if (!webinarRegistration.reportValidity()) return;
+
+  const message = [
+    'Hello Divine Bliss Foundation, I have paid ₹99 for the live webinar. Please verify my payment and confirm my registration.',
+    '',
+    `Name: ${name}`,
+    `Phone: ${phone}`,
+    `Email: ${fields.email.value.trim()}`,
+    `UPI transaction reference: ${transaction}`,
+    `Preferred language: ${language === 'kn' ? 'Kannada' : 'English'}`
+  ].join('\n');
+  window.open(whatsappUrl + '?text=' + encodeURIComponent(message), '_blank', 'noopener');
+});
 
 const faqVideo = document.querySelector('.faq-video');
 if (faqVideo) {
